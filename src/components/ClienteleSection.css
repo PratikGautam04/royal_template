@@ -1,0 +1,131 @@
+.rd-client-wall {
+  background: #f2efe9;
+  padding: clamp(24px, 5vw, 72px);
+  border: 0;
+  color: #f8f7f4;
+  position: relative;
+  isolation: isolate;
+}
+.rd-client-wall:before {
+  content: '';
+  position: absolute;
+  inset: clamp(12px, 3vw, 44px);
+  border-radius: 28px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0,
+      transparent calc(20% - 1px),
+      #ffffff13 calc(20% - 1px),
+      #ffffff13 20%
+    ),
+    #151515;
+  z-index: -1;
+}
+.rd-client-wall > div:first-child {
+  padding: 24px clamp(12px, 3vw, 54px);
+  margin-bottom: 12px;
+}
+.rd-client-wall > div:first-child > div {
+  border-color: #ffffff26;
+}
+.rd-client-wall h2 {
+  color: #fff;
+}
+.rd-client-wall h2 span {
+  color: #c7b49e;
+}
+.rd-client-wall .font-mono {
+  color: #d6b69b;
+}
+.rd-wall-row {
+  overflow: hidden;
+  position: relative;
+  margin: 0 clamp(0px, 2vw, 24px);
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+  padding-block: 5px;
+}
+.rd-wall-track {
+  display: flex;
+  width: max-content;
+  animation: rd-logo-loop 32s linear infinite;
+  will-change: transform;
+  margin-left: calc(-1 * var(--row-offset));
+}
+.rd-wall-reverse {
+  animation-direction: reverse;
+  animation-duration: 36s;
+}
+.rd-wall-group {
+  display: flex;
+  gap: clamp(16px, 3vw, 52px);
+  padding-right: clamp(16px, 3vw, 52px);
+  flex: none;
+}
+.rd-wall-tile {
+  width: clamp(120px, 15vw, 210px);
+  height: clamp(62px, 8vw, 110px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  flex: none;
+}
+.rd-wall-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+.rd-wall-tile:hover img {
+  transform: scale(1.06);
+}
+@media (hover: hover) {
+  .rd-wall-row:hover .rd-wall-track {
+    animation-play-state: paused;
+  }
+}
+@keyframes rd-logo-loop {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 640px) {
+  .rd-client-wall {
+    padding: 28px 16px 36px;
+  }
+  .rd-client-wall:before {
+    inset: 8px;
+    border-radius: 18px;
+  }
+  .rd-client-wall > div:first-child {
+    padding: 14px 10px;
+  }
+  .rd-wall-tile {
+    width: 120px;
+    height: 62px;
+  }
+  .rd-wall-track {
+    margin-left: calc(-0.5 * var(--row-offset));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-wall-row {
+    overflow-x: auto;
+    mask-image: none;
+  }
+  .rd-wall-track {
+    animation: none;
+    will-change: auto;
+    margin-left: 0;
+  }
+  .rd-wall-group[aria-hidden='true'] {
+    display: none;
+  }
+}

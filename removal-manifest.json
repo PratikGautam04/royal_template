@@ -1,0 +1,387 @@
+[
+  {
+    "file": "src/components/CategorySection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 9463
+  },
+  {
+    "file": "src/components/CompanyProfileBanner.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 3223
+  },
+  {
+    "file": "src/components/ContactSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 17737
+  },
+  {
+    "file": "src/components/CustomCursor.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 3018
+  },
+  {
+    "file": "src/components/InfiniteSpecsTicker.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 3268
+  },
+  {
+    "file": "src/components/InteractiveMechanismSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 14749
+  },
+  {
+    "file": "src/components/MaterialTextureSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 9289
+  },
+  {
+    "file": "src/components/ProcessSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 6886
+  },
+  {
+    "file": "src/components/ProductCollectionSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 11237
+  },
+  {
+    "file": "src/components/ProductDetailModal.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 16767
+  },
+  {
+    "file": "src/components/ProductsInfiniteReel.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 6343
+  },
+  {
+    "file": "src/components/ProjectDetailModal.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 6529
+  },
+  {
+    "file": "src/components/ProjectsInfiniteStrip.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 5910
+  },
+  {
+    "file": "src/components/SpecificationSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 5845
+  },
+  {
+    "file": "src/components/StatsSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 3395
+  },
+  {
+    "file": "src/components/SurfaceMaterialsTicker.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 2102
+  },
+  {
+    "file": "src/components/WhyRoyaleSection.tsx",
+    "reason": "Unreachable from src/main.tsx; no active route or import.",
+    "bytes": 7748
+  },
+  {
+    "file": "src/components/CMSDrawer.tsx",
+    "reason": "Unauthenticated browser-only mock CMS; no persistence or backend.",
+    "bytes": 8227
+  },
+  {
+    "file": "src/assets/images/product_marble_corner_1790596802057.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 767101
+  },
+  {
+    "file": "src/assets/images/about_showroom_library_1790596421311.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 924207
+  },
+  {
+    "file": "src/assets/images/project_flagship_gallery_1790593618404.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 858564
+  },
+  {
+    "file": "src/assets/images/project_surface_pavilion_1790603901855.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 758547
+  },
+  {
+    "file": "src/assets/images/product_booth_wood_1790596783052.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 857314
+  },
+  {
+    "file": "src/assets/images/about_showroom_corridor_1790596403445.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 765355
+  },
+  {
+    "file": "src/assets/images/macro_smoked_oak_veneer_1790620531507.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 718363
+  },
+  {
+    "file": "src/assets/images/about_showroom_table_1790596378745.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 848888
+  },
+  {
+    "file": "src/assets/images/hero_surface_showroom_1790593563321.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 786372
+  },
+  {
+    "file": "src/assets/images/insca_showroom_hero_1790594473377.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 815505
+  },
+  {
+    "file": "src/assets/images/macro_calacatta_marble_surface_1790620544192.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 546165
+  },
+  {
+    "file": "src/assets/images/project_veneer_atelier_1790603879211.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 808326
+  },
+  {
+    "file": "src/assets/images/product_booklet_display_1790593595750.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 698325
+  },
+  {
+    "file": "src/assets/images/product_glass_pavilion_1790596822425.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 785571
+  },
+  {
+    "file": "src/assets/images/about_precision_factory_1790593578347.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 779535
+  },
+  {
+    "file": "src/assets/images/product_slider_system_1790593607221.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 741274
+  },
+  {
+    "file": "public/src/assets/images/product_marble_corner_1790596802057.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 767101
+  },
+  {
+    "file": "public/src/assets/images/about_showroom_library_1790596421311.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 924207
+  },
+  {
+    "file": "public/src/assets/images/project_flagship_gallery_1790593618404.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 858564
+  },
+  {
+    "file": "public/src/assets/images/project_surface_pavilion_1790603901855.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 758547
+  },
+  {
+    "file": "public/src/assets/images/product_booth_wood_1790596783052.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 857314
+  },
+  {
+    "file": "public/src/assets/images/about_showroom_corridor_1790596403445.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 765355
+  },
+  {
+    "file": "public/src/assets/images/about_showroom_table_1790596378745.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 848888
+  },
+  {
+    "file": "public/src/assets/images/hero_surface_showroom_1790593563321.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 786372
+  },
+  {
+    "file": "public/src/assets/images/insca_showroom_hero_1790594473377.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 815505
+  },
+  {
+    "file": "public/src/assets/images/project_veneer_atelier_1790603879211.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 808326
+  },
+  {
+    "file": "public/src/assets/images/product_booklet_display_1790593595750.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 698325
+  },
+  {
+    "file": "public/src/assets/images/product_glass_pavilion_1790596822425.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 785571
+  },
+  {
+    "file": "public/src/assets/images/about_precision_factory_1790593578347.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 779535
+  },
+  {
+    "file": "public/src/assets/images/product_slider_system_1790593607221.jpg",
+    "reason": "Byte-identical copy; active source references /images/ instead.",
+    "bytes": 741274
+  },
+  {
+    "file": "public/images/clientele/15.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 42663
+  },
+  {
+    "file": "public/images/clientele/13.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 46602
+  },
+  {
+    "file": "public/images/clientele/16.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 25087
+  },
+  {
+    "file": "public/images/clientele/12.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 45584
+  },
+  {
+    "file": "public/images/clientele/08.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 25623
+  },
+  {
+    "file": "public/images/clientele/21.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 40754
+  },
+  {
+    "file": "public/images/clientele/04.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 65472
+  },
+  {
+    "file": "public/images/clientele/09.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 27684
+  },
+  {
+    "file": "public/images/clientele/14.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 59974
+  },
+  {
+    "file": "public/images/clientele/20.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 27787
+  },
+  {
+    "file": "public/images/clientele/10.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 36086
+  },
+  {
+    "file": "public/images/clientele/19.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 66160
+  },
+  {
+    "file": "public/images/clientele/06.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 43495
+  },
+  {
+    "file": "public/images/clientele/07.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 41313
+  },
+  {
+    "file": "public/images/clientele/17.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 44344
+  },
+  {
+    "file": "public/images/clientele/05.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 53225
+  },
+  {
+    "file": "public/images/clientele/02.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 46832
+  },
+  {
+    "file": "public/images/clientele/11.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 31796
+  },
+  {
+    "file": "public/images/clientele/18.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 63100
+  },
+  {
+    "file": "public/images/clientele/03.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 41384
+  },
+  {
+    "file": "public/images/clientele/01.png",
+    "reason": "Logo wall uses only the corresponding mono/ asset; no other references.",
+    "bytes": 42513
+  },
+  {
+    "file": "public/images/macro_calacatta_marble_surface_1790620544192.jpg",
+    "reason": "No reference in remaining website source; original asset retained in source archive.",
+    "bytes": 546165
+  },
+  {
+    "file": "public/images/macro_smoked_oak_veneer_1790620531507.jpg",
+    "reason": "No reference in remaining website source; original asset retained in source archive.",
+    "bytes": 718363
+  },
+  {
+    "file": "public/images/product_glass_pavilion_1790596822425.jpg",
+    "reason": "No reference in remaining website source; original asset retained in source archive.",
+    "bytes": 785571
+  },
+  {
+    "file": "metadata.json",
+    "reason": "AI Studio capability metadata; not used by the Vite application.",
+    "bytes": 354
+  },
+  {
+    "file": ".env.example",
+    "reason": "Only unused Gemini key and AI Studio URL placeholders; no application env reads.",
+    "bytes": 445
+  },
+  {
+    "file": "bun.lock",
+    "reason": "Duplicate package-manager lockfile; npm is the documented installer.",
+    "bytes": 74279
+  },
+  {
+    "file": "PRODUCT-PAGES.md",
+    "reason": "Historical setup notes consolidated in README.",
+    "bytes": 689
+  },
+  {
+    "file": "VIDEO-SETUP.md",
+    "reason": "Video setup consolidated in README.",
+    "bytes": 284
+  }
+]

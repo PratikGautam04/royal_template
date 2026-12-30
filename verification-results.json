@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-26",
+  "browser": "Headless Chromium, production preview",
+  "desktop_and_interaction_suite": {
+    "results": [
+      [
+        "Desktop homepage, intro skip, all product/project links, logo wall, media",
+        "PASS"
+      ],
+      [
+        "Product/project category filters and counts",
+        "PASS"
+      ],
+      [
+        "Footer invalid/valid input and encoded WhatsApp request (intercepted)",
+        "PASS"
+      ],
+      [
+        "Catalogue dialog validation, WhatsApp handoff, text download, Escape",
+        "PASS"
+      ],
+      [
+        "Detail route /products/360-rotational-slider",
+        "PASS"
+      ],
+      [
+        "Detail route /products/acoustic-fluted-tower",
+        "PASS"
+      ],
+      [
+        "Detail route /products/alabaster-stand",
+        "PASS"
+      ],
+      [
+        "Detail route /products/album-structure",
+        "PASS"
+      ],
+      [
+        "Detail route /products/booklet-display",
+        "PASS"
+      ],
+      [
+        "Detail route /products/cassette-8x4",
+        "PASS"
+      ],
+      [
+        "Detail route /products/centre-structure",
+        "PASS"
+      ],
+      [
+        "Detail route /products/compact-swatch-carousel",
+        "PASS"
+      ],
+      [
+        "Detail route /products/door-pivots",
+        "PASS"
+      ],
+      [
+        "Detail route /products/flag-structure",
+        "PASS"
+      ],
+      [
+        "Detail route /products/laminate-10x4",
+        "PASS"
+      ],
+      [
+        "Detail route /products/laminate-2x1",
+        "PASS"
+      ],
+      [
+        "Detail route /products/laminate-4-in-1",
+        "PASS"
+      ],
+      [
+        "Detail route /products/laminate-8x2",
+        "PASS"
+      ],
+      [
+        "Detail route /products/laminate-8x4",
+        "PASS"
+      ],
+      [
+        "Detail route /products/louvers-panel",
+        "PASS"
+      ],
+      [
+        "Detail route /products/sliding-multipanel-drawer",
+        "PASS"
+      ],
+      [
+        "Detail route /products/small-stand-display",
+        "PASS"
+      ],
+      [
+        "Detail route /products/vertical-pullout-showcase",
+        "PASS"
+      ],
+      [
+        "Detail route /products/wall-slider-panels",
+        "PASS"
+      ],
+      [
+        "Detail route /products/waterfall-ceramic-veneer",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/archidply-concept-showroom",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/centuryply-experience-pavilion",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/decowood-veneer-atelier",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/durian-surface-experience",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/greenlam-signature-studio",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/merino-experience-lounge",
+        "PASS"
+      ],
+      [
+        "Detail route /projects/royale-touche-galleria",
+        "PASS"
+      ],
+      [
+        "Desktop product gallery, lightbox keys, drawing controls, dimension table",
+        "PASS"
+      ],
+      [
+        "Project image lightbox",
+        "PASS"
+      ],
+      [
+        "Video modal and alternate clip selection",
+        "PASS"
+      ],
+      [
+        "Unknown routes and noindex metadata",
+        "PASS"
+      ],
+      [
+        "Mobile menu, navigation, touch sliders, product/project responsive layout",
+        "PASS"
+      ],
+      [
+        "No JavaScript runtime errors",
+        "PASS"
+      ],
+      [
+        "No local failed HTTP requests",
+        "PASS"
+      ]
+    ],
+    "errors": [],
+    "network": [],
+    "failed": []
+  },
+  "mobile_routes": [
+    "/",
+    "/products/360-rotational-slider",
+    "/products/acoustic-fluted-tower",
+    "/products/alabaster-stand",
+    "/products/album-structure",
+    "/products/booklet-display",
+    "/products/cassette-8x4",
+    "/products/centre-structure",
+    "/products/compact-swatch-carousel",
+    "/products/door-pivots",
+    "/products/flag-structure",
+    "/products/laminate-10x4",
+    "/products/laminate-2x1",
+    "/products/laminate-4-in-1",
+    "/products/laminate-8x2",
+    "/products/laminate-8x4",
+    "/products/louvers-panel",
+    "/products/sliding-multipanel-drawer",
+    "/products/small-stand-display",
+    "/products/vertical-pullout-showcase",
+    "/products/wall-slider-panels",
+    "/products/waterfall-ceramic-veneer",
+    "/projects/archidply-concept-showroom",
+    "/projects/centuryply-experience-pavilion",
+    "/projects/decowood-veneer-atelier",
+    "/projects/durian-surface-experience",
+    "/projects/greenlam-signature-studio",
+    "/projects/merino-experience-lounge",
+    "/projects/royale-touche-galleria"
+  ],
+  "automatic_intro_dismissal": "PASS",
+  "media": [
+    {
+      "path": "public/product-gallery/alabaster-stand/video-4.mp4",
+      "original_bytes": 32262586,
+      "final_bytes": 13709762,
+      "codec_before": "hevc",
+      "codec_after": "h264",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "duration": 52.57
+    },
+    {
+      "path": "public/product-gallery/cassette-8x4/video-21.mp4",
+      "original_bytes": 63060005,
+      "final_bytes": 12713791,
+      "codec_before": "hevc",
+      "codec_after": "h264",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration": 24.683333
+    },
+    {
+      "path": "public/product-gallery/wall-slider-panels/video-59.mp4",
+      "original_bytes": 33334466,
+      "final_bytes": 19310326,
+      "codec_before": "h264",
+      "codec_after": "h264",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration": 27.476
+    },
+    {
+      "path": "public/product-gallery/wall-slider-panels/video-63.mp4",
+      "original_bytes": 6508208,
+      "final_bytes": 6508208,
+      "codec_before": "h264",
+      "codec_after": "h264",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "duration": 29.909333
+    },
+    {
+      "path": "public/product-gallery/wall-slider-panels/video-64.mp4",
+      "original_bytes": 7114439,
+      "final_bytes": 7114439,
+      "codec_before": "h264",
+      "codec_after": "h264",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "duration": 32.218854
+    },
+    {
+      "path": "public/videos/royale-intro.mp4",
+      "original_bytes": 1426851,
+      "final_bytes": 1426851,
+      "codec_before": "h264",
+      "codec_after": "h264",
+      "dimensions": [
+        1344,
+        768
+      ],
+      "duration": 5.166667
+    }
+  ],
+  "video_playback": [
+    "/product-gallery/alabaster-stand/video-4.mp4 {'width': 720, 'height': 1280, 'time': 0.622543, 'duration': 52.57}",
+    "/product-gallery/cassette-8x4/video-21.mp4 {'width': 1080, 'height': 1920, 'time': 0.549825, 'duration': 24.683333}",
+    "/product-gallery/wall-slider-panels/video-59.mp4 {'width': 1080, 'height': 1920, 'time': 0.560999, 'duration': 27.476}",
+    "/product-gallery/wall-slider-panels/video-63.mp4 {'width': 720, 'height': 1280, 'time': 0.56036, 'duration': 29.909333}",
+    "/product-gallery/wall-slider-panels/video-64.mp4 {'width': 720, 'height': 1280, 'time': 0.564076, 'duration': 32.218854}",
+    "/videos/royale-intro.mp4 {'width': 1344, 'height': 768, 'time': 0.548384, 'duration': 5.166667}"
+  ],
+  "build": "PASS",
+  "strict_typecheck": "PASS",
+  "asset_tests": "2 passed",
+  "npm_audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  }
+}
